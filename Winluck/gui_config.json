@@ -1,0 +1,22 @@
+{
+  "BET_LEVELS": [1000, 2000, 4000, 8000, 17000, 34000],
+  "start_amount": 1000,
+  "max_levels": 6,
+  "max_retries": 10,
+  "telegram_enabled": false,
+  "telegram_token": "",
+  "telegram_chat_id": "",
+  "log_file_path": "logs/",
+  "gui_theme": "dark",
+  "gui_accent_color": "blue",
+  "window_width": 1200,
+  "window_height": 750,
+  "auto_save_logs": true,
+  "max_log_lines": 1000,
+  "refresh_interval": 1.5,
+  "retry_on_fail": true,
+  "notify_on_start": true,
+  "notify_on_stop": true,
+  "notify_on_win": true,
+  "notify_on_loss": false
+}

@@ -1,0 +1,13 @@
+requests>=2.25.0
+pyautogui>=0.9.50
+pytesseract>=0.3.10
+opencv-python>=4.5.0
+numpy>=1.21.0
+Pillow>=9.0.0
+customtkinter>=5.0.0
+pywin32>=300
+pywinauto>=0.6.8
+beautifulsoup4>=4.9.0
+lxml>=4.6.0
+selenium>=4.15.0
+webdriver-manager>=4.0.0

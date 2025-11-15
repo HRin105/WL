@@ -1,0 +1,78 @@
+{
+    "TELE_REGION": [
+        28,
+        989,
+        197,
+        82
+    ],
+    "AMOUNT_REGION": [
+        828,
+        88,
+        101,
+        38
+    ],
+    "BTN_LON_POS": [
+        641,
+        613
+    ],
+    "BTN_NHO_POS": [
+        799,
+        612
+    ],
+    "BET_BOX_POS": [
+        760,
+        947
+    ],
+    "BTN_GUI_POS": [
+        733,
+        1094
+    ],
+    "TELE_CLICK_POS": [
+        10,
+        384
+    ],
+    "DELAY_AFTER_BET": 18,
+    "DELAY_AFTER_WIN_WAIT": 19,
+    "TESS_CMD": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+    "BET_LEVELS": [
+        1000,
+        2000,
+        4000,
+        8000,
+        17000,
+        34000
+    ],
+    "OCR_CONFIG": {
+        "use_ocr_space": false,
+        "ocr_space_api_key": "K81981476288957",
+        "fallback_to_tesseract": true
+    },
+    "PP2_INITIAL_REGION": [
+        694,
+        776,
+        85,
+        315
+    ],
+    "PP2_RESULT_REGION": [
+        698,
+        782,
+        76,
+        33
+    ],
+    "HISTORY_CHECK_REGION": [
+        788,
+        735,
+        139,
+        40
+    ],
+    "HISTORY_CLICK_POS": [
+        843,
+        695
+    ],
+    "PERIOD_REGION": [
+        721,
+        289,
+        219,
+        41
+    ]
+}

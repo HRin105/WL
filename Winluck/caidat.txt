@@ -1,0 +1,36 @@
+Auto Winluck - Danh sách cài đặt
+================================
+
+1. Python & môi trường làm việc
+- Cài Python 3.10 (64-bit) từ Microsoft Store (đã kèm pip) và đảm bảo lệnh `py` hoặc `python` hoạt động trong PowerShell/CMD.
+- Dùng trực tiếp pip của bản Python này để cài thư viện (ví dụ: `py -3.10 -m pip install ...`).
+
+2. Thư viện Python cho chế độ tự động CLI (Auto_Winluck.py, winluck_app_automation.py)
+- Cài theo file requirements.txt:
+  pip install -r requirements.txt
+- Thành phần bên trong:
+  - requests>=2.25.0 - gửi request cấu hình/điều khiển từ xa.
+  - pyautogui>=0.9.50 - thao tác chuột/phím (Auto_Winluck.py, get_pos.py).
+  - pytesseract>=0.3.10 + Pillow>=9.0.0 + opencv-python>=4.5.0 + numpy>=1.21.0 - đọc số liệu bằng OCR (config.json).
+  - customtkinter>=5.0.0 - dựng giao diện điều khiển đơn giản (Auto_Winluck.py: Chay_Giao_Dien_Chinh).
+  - pywin32>=300 (win32api/win32con/win32gui) - thao tác handle cửa sổ (winluck_app_automation.py).
+  - pywinauto>=0.6.8 - tự động hoá ứng dụng Winluck (winluck_app_automation.py).
+  - beautifulsoup4>=4.9.0 + lxml>=4.6.0 - phân tích HTML (dùng cho các bộ đọc lịch sử).
+  - selenium>=4.15.0 + webdriver-manager>=4.0.0 - điều khiển trình duyệt nếu cần truy cập Winluck web.
+
+3. Thư viện bổ sung cho giao diện mở rộng & Telegram
+- Nếu chạy giao diện theo dõi/biểu đồ, cài thêm requirements_gui.txt:
+  pip install -r requirements_gui.txt
+- Thành phần đáng chú ý:
+  - pyautogui==0.9.53, pywinauto==0.6.8, customtkinter==5.2.0, requests==2.31.0 - bản cố định cho GUI.
+  - python-telegram-bot==20.7 - gửi thông báo qua Telegram (Auto_Winluck_telegram_notifier.py + telegram_config.json).
+  - Pillow==10.1.0 + matplotlib==3.8.2 - hiển thị ảnh và vẽ biểu đồ lịch sử trong GUI.
+  - pywin32==306 - bản cập nhật mới nhất cho giao diện.
+
+4. Thành phần ngoài Python cần cài thủ công
+- Tesseract-OCR for Windows (C:\Program Files\Tesseract-OCR\tesseract.exe) để pytesseract hoạt động như cấu hình trong config.json.
+- Telegram Bot & Chat ID: tạo bot qua @BotFather, điền bot_token/chat_id vào telegram_config.json để bật thông báo.
+- (Tùy chọn) OCR.Space API key: nếu bật use_ocr_space trong config.json, cần giữ API key hợp lệ.
+- Telegram Desktop & ứng dụng Winluck phải được cài đặt/sẵn sàng vì auto bot tương tác trực tiếp với cửa sổ của chúng.
+
+Thực hiện xong các bước trên, chạy `python Auto_Winluck.py` (CLI) hoặc các script GUI tuỳ nhu cầu bằng bản Python Microsoft Store vừa cài.

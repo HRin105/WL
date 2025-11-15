@@ -1,0 +1,13 @@
+{
+    "bot_token": "8235123564:AAGMZyDnCGa3uVIZruxWs0mv53HqvwwHty4",
+    "chat_id": "7756030360",
+    "enabled": true,
+    "notify_on_start": true,
+    "notify_on_stop": true,
+    "notify_on_win": true,
+    "notify_on_lose": true,
+    "notify_on_error": true,
+    "notify_balance_updates": true,
+    "notify_bet_changes": true,
+    "initial_bet": 1000
+}
